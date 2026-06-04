@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Neural</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <div class="home-page">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="home.html" class="navbar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="white">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <span class="brand-name">Neural</span>
+      </a>
+
+      <div class="navbar-right">
+        <div class="user-avatar" title="Profile">AI</div>
+        <button class="btn-logout" id="logoutBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+            <polyline points="16 17 21 12 16 7"/>
+            <line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          Logout
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <main class="home-hero" style="position:relative;z-index:1;">
+      <div class="hero-card">
+
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Platform Live
+        </div>
+
+        <h1 class="hero-greeting">Hello World 👋</h1>
+        <p class="hero-subtitle">
+          Welcome to the <strong style="color:#fff;font-weight:500;">AI Fine-Tuning Platform</strong><br/>
+          Train, evaluate, and deploy your custom models.
+        </p>
+
+        <div class="hero-glow-card">
+          <!-- Decorative code-like block -->
+          <div style="font-family:'DM Mono',monospace; font-size:0.8rem; text-align:left; color:#64748B; line-height:1.8; user-select:none;">
+            <span style="color:#6366F1;">import</span>
+            <span style="color:#F0F4FF;"> neural </span>
+            <span style="color:#6366F1;">from</span>
+            <span style="color:#06B6D4;"> "@neural/sdk"</span><br/>
+            <br/>
+            <span style="color:#6366F1;">const</span>
+            <span style="color:#F0F4FF;"> model </span>
+            <span style="color:#94A3B8;">= </span>
+            <span style="color:#6366F1;">await</span>
+            <span style="color:#F0F4FF;"> neural</span>
+            <span style="color:#94A3B8;">.</span>
+            <span style="color:#34D399;">finetune</span>
+            <span style="color:#F0F4FF;">({</span><br/>
+            &nbsp;&nbsp;<span style="color:#F0F4FF;">base</span>
+            <span style="color:#94A3B8;">: </span>
+            <span style="color:#06B6D4;">"llama-3-70b"</span>
+            <span style="color:#F0F4FF;">,</span><br/>
+            &nbsp;&nbsp;<span style="color:#F0F4FF;">dataset</span>
+            <span style="color:#94A3B8;">: </span>
+            <span style="color:#06B6D4;">"my-corpus.jsonl"</span>
+            <span style="color:#F0F4FF;">,</span><br/>
+            &nbsp;&nbsp;<span style="color:#F0F4FF;">epochs</span>
+            <span style="color:#94A3B8;">: </span>
+            <span style="color:#8B5CF6;">3</span><br/>
+            <span style="color:#F0F4FF;">})</span>
+          </div>
+
+          <div style="margin-top:1.5rem; display:flex; align-items:center; gap:0.5rem; font-size:0.78rem; color:#34D399;">
+            <span style="width:8px;height:8px;background:#34D399;border-radius:50%;box-shadow:0 0 8px #34D399;display:inline-block;animation:blink 1.5s ease-in-out infinite;"></span>
+            Model training complete — 98.4% accuracy
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-value" data-count="12400" data-suffix="">0</div>
+            <div class="stat-label">Models trained</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" data-count="99" data-suffix="%">0%</div>
+            <div class="stat-label">Uptime SLA</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" data-count="340" data-suffix="ms">0ms</div>
+            <div class="stat-label">Avg. inference</div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <style>
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0.3; }
+    }
+  </style>
+  <script src="script.js"></script>
+</body>
+</html>
